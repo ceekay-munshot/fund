@@ -1,17 +1,17 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T02:57:42.179Z",
+  "generated_at": "2026-12-01T04:49:22.489Z",
   "totals": {
-    "sightings": 3808,
-    "companies": 1091,
+    "sightings": 3813,
+    "companies": 1094,
     "active_funds": 55
   },
   "per_fund": [
     {
       "fund_id": "sapphire",
       "fund_name": "Sapphire Capital",
-      "sighting_count": 731,
-      "company_count": 411,
+      "sighting_count": 732,
+      "company_count": 412,
       "companies": [
         "ADF Foods",
         "AXISCADES Tech.",
@@ -158,6 +158,7 @@
         "Hindware Home In",
         "Hirect",
         "Hoac Foods",
+        "Horizon Reclaim",
         "IIFL Finance",
         "IOL Chemicals",
         "IZMO",
@@ -429,7 +430,7 @@
     {
       "fund_id": "counter-cyclical",
       "fund_name": "Counter Cyclical",
-      "sighting_count": 304,
+      "sighting_count": 305,
       "company_count": 160,
       "companies": [
         "ABS Marine",
@@ -757,8 +758,8 @@
     {
       "fund_id": "niveshaay",
       "fund_name": "Niveshaay",
-      "sighting_count": 200,
-      "company_count": 121,
+      "sighting_count": 201,
+      "company_count": 122,
       "companies": [
         "Aarti Pharma",
         "Advait Energy",
@@ -823,6 +824,7 @@
         "MMP Industries",
         "MTAR Technologie",
         "Midwest",
+        "Morepen Labs.",
         "NGL Fine Chem",
         "Neogen Chemicals",
         "Nupur Recyclers",
@@ -886,8 +888,8 @@
     {
       "fund_id": "sequent",
       "fund_name": "Sequent Investments",
-      "sighting_count": 173,
-      "company_count": 139,
+      "sighting_count": 174,
+      "company_count": 140,
       "companies": [
         "ADF Foods",
         "Acutaas Chemical",
@@ -985,6 +987,7 @@
         "Metropolis Healt",
         "Mitsu Chem Plast",
         "Monolithisch Ind",
+        "Morepen Labs.",
         "NRB Bearings",
         "Netweb Technol.",
         "Orient Bell",
@@ -2039,8 +2042,8 @@
     {
       "fund_id": "green-portfolio",
       "fund_name": "Green Portfolio",
-      "sighting_count": 46,
-      "company_count": 36,
+      "sighting_count": 47,
+      "company_count": 37,
       "companies": [
         "Alembic Pharma",
         "Antony Waste han",
@@ -2049,6 +2052,7 @@
         "Automotive Axles",
         "Bajaj Healthcare",
         "Banswara Syntex",
+        "Earkart",
         "Electrost.Cast.",
         "Epigral",
         "Fineotex Chem",
@@ -2805,7 +2809,7 @@
     },
     {
       "sector": "Information Technology",
-      "sighting_count": 233,
+      "sighting_count": 234,
       "company_count": 68
     },
     {
@@ -2844,17 +2848,27 @@
       "company_count": 2
     },
     {
+      "sector": "Industrial Products",
+      "sighting_count": 2,
+      "company_count": 2
+    },
+    {
       "sector": "Other Construction Materials",
       "sighting_count": 2,
       "company_count": 1
     },
     {
-      "sector": "Industrial Manufacturing",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "sighting_count": 2,
+      "company_count": 1
+    },
+    {
+      "sector": "Healthcare Equipment & Supplies",
       "sighting_count": 1,
       "company_count": 1
     },
     {
-      "sector": "Industrial Products",
+      "sector": "Industrial Manufacturing",
       "sighting_count": 1,
       "company_count": 1
     },
@@ -2864,5 +2878,36 @@
       "company_count": 1
     }
   ],
-  "new_today": []
+  "new_today": [
+    {
+      "fund_name": "Counter Cyclical",
+      "company": "Dynacons Sys.",
+      "sector": "Information Technology",
+      "concall_date": "2026-11-30"
+    },
+    {
+      "fund_name": "Green Portfolio",
+      "company": "Earkart",
+      "sector": "Healthcare Equipment & Supplies",
+      "concall_date": "2026-11-30"
+    },
+    {
+      "fund_name": "Niveshaay",
+      "company": "Morepen Labs.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "concall_date": "2026-11-30"
+    },
+    {
+      "fund_name": "Sapphire Capital",
+      "company": "Horizon Reclaim",
+      "sector": "Industrial Products",
+      "concall_date": "2026-11-30"
+    },
+    {
+      "fund_name": "Sequent Investments",
+      "company": "Morepen Labs.",
+      "sector": "Pharmaceuticals & Biotechnology",
+      "concall_date": "2026-11-30"
+    }
+  ]
 }
