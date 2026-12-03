@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T16:39:18.226Z",
+  "generated_at": "2026-12-03T16:44:02.889Z",
   "min_prior_calls": 3,
   "summary": {
     "dropped": 130,
-    "gained": 307,
+    "gained": 309,
     "consistent": 431,
-    "companies_evaluated": 1001
+    "companies_evaluated": 1002
   },
   "dropped": [
     {
@@ -1441,6 +1441,14 @@
   ],
   "gained": [
     {
+      "fund_id": "counter-cyclical",
+      "fund_name": "Counter Cyclical",
+      "company": "Arabian Petrol.",
+      "ticker": "ARABIAN",
+      "sector": "Petroleum Products",
+      "latest_call_date": "2026-12-02"
+    },
+    {
       "fund_id": "finavenue",
       "fund_name": "Finavenue",
       "company": "TIPCO Engineering",
@@ -1807,6 +1815,14 @@
       "ticker": "LEMONTREE",
       "sector": "Consumer Discretionary",
       "latest_call_date": "2026-11-17"
+    },
+    {
+      "fund_id": "lucky",
+      "fund_name": "Lucky Investments",
+      "company": "Expleo Solutions",
+      "ticker": "EXPLEOSOL",
+      "sector": "Information Technology",
+      "latest_call_date": "2026-11-16"
     },
     {
       "fund_id": "alchemy",
