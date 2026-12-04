@@ -1,17 +1,17 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-04T18:51:20.302Z",
+  "generated_at": "2026-12-04T22:06:27.465Z",
   "totals": {
-    "sightings": 3796,
-    "companies": 1091,
+    "sightings": 3800,
+    "companies": 1094,
     "active_funds": 55
   },
   "per_fund": [
     {
       "fund_id": "sapphire",
       "fund_name": "Sapphire Capital",
-      "sighting_count": 724,
-      "company_count": 405,
+      "sighting_count": 725,
+      "company_count": 406,
       "companies": [
         "ADF Foods",
         "AXISCADES Tech.",
@@ -116,6 +116,7 @@
         "Excelsoft Tech.",
         "Expleo Solutions",
         "Fairchem Organic",
+        "Felix Industries",
         "Filatex India",
         "Fredun Pharma",
         "Frog Innovations",
@@ -1030,8 +1031,8 @@
     {
       "fund_id": "crown",
       "fund_name": "Crown Capital",
-      "sighting_count": 149,
-      "company_count": 108,
+      "sighting_count": 151,
+      "company_count": 110,
       "companies": [
         "AGI Greenpac",
         "Aditya Infotech",
@@ -1055,7 +1056,9 @@
         "Divgi Torq",
         "E to E Transportation",
         "Ellen.Indl.Gas",
+        "Enser",
         "Enviro Infra",
+        "Felix Industries",
         "Fineotex Chem",
         "Fujiyama Power",
         "GSM Foils",
@@ -1957,8 +1960,8 @@
     {
       "fund_id": "wallfort",
       "fund_name": "Wallfort PMS",
-      "sighting_count": 49,
-      "company_count": 31,
+      "sighting_count": 50,
+      "company_count": 32,
       "companies": [
         "Aeroflex",
         "Aether Industri.",
@@ -1969,6 +1972,7 @@
         "Blue Jet Health",
         "Chatterbox Tech",
         "Deep Industries",
+        "Delaplex",
         "Ellen.Indl.Gas",
         "GK Energy",
         "Gala Precis. Eng",
@@ -2812,8 +2816,8 @@
     },
     {
       "sector": "Utilities",
-      "sighting_count": 62,
-      "company_count": 21
+      "sighting_count": 64,
+      "company_count": 22
     },
     {
       "sector": "Energy",
@@ -2871,6 +2875,16 @@
       "company_count": 1
     },
     {
+      "sector": "IT - Services",
+      "sighting_count": 1,
+      "company_count": 1
+    },
+    {
+      "sector": "IT - Software",
+      "sighting_count": 1,
+      "company_count": 1
+    },
+    {
       "sector": "Petroleum Products",
       "sighting_count": 1,
       "company_count": 1
@@ -2881,5 +2895,30 @@
       "company_count": 1
     }
   ],
-  "new_today": []
+  "new_today": [
+    {
+      "fund_name": "Crown Capital",
+      "company": "Enser",
+      "sector": "IT - Services",
+      "concall_date": "2026-12-03"
+    },
+    {
+      "fund_name": "Crown Capital",
+      "company": "Felix Industries",
+      "sector": "Utilities",
+      "concall_date": "2026-12-03"
+    },
+    {
+      "fund_name": "Sapphire Capital",
+      "company": "Felix Industries",
+      "sector": "Utilities",
+      "concall_date": "2026-12-03"
+    },
+    {
+      "fund_name": "Wallfort PMS",
+      "company": "Delaplex",
+      "sector": "IT - Software",
+      "concall_date": "2026-12-03"
+    }
+  ]
 }
