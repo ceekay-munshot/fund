@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T17:16:25.670Z",
+  "generated_at": "2026-12-06T22:00:22.189Z",
   "min_prior_calls": 3,
   "summary": {
-    "dropped": 130,
-    "gained": 312,
-    "consistent": 431,
+    "dropped": 133,
+    "gained": 311,
+    "consistent": 428,
     "companies_evaluated": 1004
   },
   "dropped": [
@@ -39,6 +39,17 @@
       "latest_call_date": "2026-11-12",
       "last_seen_date": "2026-08-17",
       "prior_calls_attended": 5,
+      "tier": "strong"
+    },
+    {
+      "fund_id": "sapphire",
+      "fund_name": "Sapphire Capital",
+      "company": "Manaksia Coated",
+      "ticker": "MANAKCOAT",
+      "sector": "Industrials",
+      "latest_call_date": "2026-12-04",
+      "last_seen_date": "2026-07-18",
+      "prior_calls_attended": 4,
       "tier": "strong"
     },
     {
@@ -566,6 +577,28 @@
       "sector": "Industrials",
       "latest_call_date": "2026-11-18",
       "last_seen_date": "2026-08-12",
+      "prior_calls_attended": 3,
+      "tier": "strong"
+    },
+    {
+      "fund_id": "niveshaay",
+      "fund_name": "Niveshaay",
+      "company": "CMR Green Tech.",
+      "ticker": "CMRGREEN",
+      "sector": "Industrials",
+      "latest_call_date": "2026-11-18",
+      "last_seen_date": "2026-08-17",
+      "prior_calls_attended": 3,
+      "tier": "strong"
+    },
+    {
+      "fund_id": "sapphire",
+      "fund_name": "Sapphire Capital",
+      "company": "CMR Green Tech.",
+      "ticker": "CMRGREEN",
+      "sector": "Industrials",
+      "latest_call_date": "2026-11-18",
+      "last_seen_date": "2026-08-17",
       "prior_calls_attended": 3,
       "tier": "strong"
     },
@@ -1440,6 +1473,14 @@
     }
   ],
   "gained": [
+    {
+      "fund_id": "nv-alpha",
+      "fund_name": "NV Alpha",
+      "company": "Manaksia Coated",
+      "ticker": "MANAKCOAT",
+      "sector": "Industrials",
+      "latest_call_date": "2026-12-04"
+    },
     {
       "fund_id": "sapphire",
       "fund_name": "Sapphire Capital",
@@ -3679,22 +3720,6 @@
       "ticker": "LANDMARK",
       "sector": "Consumer Discretionary",
       "latest_call_date": "2026-08-19"
-    },
-    {
-      "fund_id": "alchemy",
-      "fund_name": "Alchemy Capital",
-      "company": "CMR Green Tech.",
-      "ticker": "CMRGREEN",
-      "sector": "Industrials",
-      "latest_call_date": "2026-08-17"
-    },
-    {
-      "fund_id": "icici-prudential",
-      "fund_name": "ICICI Prudential AMC",
-      "company": "CMR Green Tech.",
-      "ticker": "CMRGREEN",
-      "sector": "Industrials",
-      "latest_call_date": "2026-08-17"
     },
     {
       "fund_id": "boring",
