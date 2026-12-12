@@ -1,16 +1,16 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T04:32:43.592Z",
+  "generated_at": "2026-12-12T07:11:03.267Z",
   "totals": {
-    "sightings": 3812,
-    "companies": 1097,
+    "sightings": 3815,
+    "companies": 1099,
     "active_funds": 55
   },
   "per_fund": [
     {
       "fund_id": "sapphire",
       "fund_name": "Sapphire Capital",
-      "sighting_count": 726,
+      "sighting_count": 727,
       "company_count": 406,
       "companies": [
         "ADF Foods",
@@ -1034,8 +1034,8 @@
     {
       "fund_id": "crown",
       "fund_name": "Crown Capital",
-      "sighting_count": 151,
-      "company_count": 110,
+      "sighting_count": 152,
+      "company_count": 111,
       "companies": [
         "AGI Greenpac",
         "Aditya Infotech",
@@ -1132,6 +1132,7 @@
         "Tejas Networks",
         "Tembo Global",
         "Texmaco Rail",
+        "Tieramet",
         "Tonbo Imaging",
         "True Colors",
         "Ugro Capital",
@@ -2755,6 +2756,16 @@
       ]
     },
     {
+      "fund_id": "buoyant",
+      "fund_name": "Buoyant Capital",
+      "sighting_count": 2,
+      "company_count": 2,
+      "companies": [
+        "Indegene",
+        "Varroc Engineer"
+      ]
+    },
+    {
       "fund_id": "soic",
       "fund_name": "SOIC",
       "sighting_count": 2,
@@ -2762,15 +2773,6 @@
       "companies": [
         "CSB Bank",
         "Indian Metals"
-      ]
-    },
-    {
-      "fund_id": "buoyant",
-      "fund_name": "Buoyant Capital",
-      "sighting_count": 1,
-      "company_count": 1,
-      "companies": [
-        "Varroc Engineer"
       ]
     },
     {
@@ -2796,8 +2798,8 @@
     },
     {
       "sector": "Healthcare",
-      "sighting_count": 393,
-      "company_count": 103
+      "sighting_count": 394,
+      "company_count": 104
     },
     {
       "sector": "Commodities",
@@ -2811,7 +2813,7 @@
     },
     {
       "sector": "Information Technology",
-      "sighting_count": 233,
+      "sighting_count": 234,
       "company_count": 67
     },
     {
@@ -2880,6 +2882,11 @@
       "company_count": 1
     },
     {
+      "sector": "Unknown",
+      "sighting_count": 2,
+      "company_count": 2
+    },
+    {
       "sector": "Commercial Services & Supplies",
       "sighting_count": 1,
       "company_count": 1
@@ -2903,12 +2910,26 @@
       "sector": "Petroleum Products",
       "sighting_count": 1,
       "company_count": 1
-    },
-    {
-      "sector": "Unknown",
-      "sighting_count": 1,
-      "company_count": 1
     }
   ],
-  "new_today": []
+  "new_today": [
+    {
+      "fund_name": "Buoyant Capital",
+      "company": "Indegene",
+      "sector": "Healthcare",
+      "concall_date": "2026-12-11"
+    },
+    {
+      "fund_name": "Crown Capital",
+      "company": "Tieramet",
+      "sector": "Unknown",
+      "concall_date": "2026-12-11"
+    },
+    {
+      "fund_name": "Sapphire Capital",
+      "company": "Canarys Automa.",
+      "sector": "Information Technology",
+      "concall_date": "2026-12-11"
+    }
+  ]
 }
