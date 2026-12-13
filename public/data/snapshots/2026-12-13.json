@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-12T20:10:59.851Z",
+  "generated_at": "2026-12-13T05:42:07.385Z",
   "totals": {
-    "sightings": 3816,
-    "companies": 1099,
+    "sightings": 3820,
+    "companies": 1100,
     "active_funds": 55
   },
   "per_fund": [
@@ -1421,13 +1421,14 @@
     {
       "fund_id": "maximal",
       "fund_name": "Maximal Capital",
-      "sighting_count": 94,
-      "company_count": 49,
+      "sighting_count": 95,
+      "company_count": 50,
       "companies": [
         "AWFIS Space",
         "Anantam Highways",
         "Arman Financial",
         "Bluspring Enter.",
+        "Brookfield India",
         "Cantabil Retail",
         "Capital Infra",
         "Digitide Solutio",
@@ -2209,6 +2210,39 @@
       ]
     },
     {
+      "fund_id": "perpetuity",
+      "fund_name": "Perpetuity",
+      "sighting_count": 40,
+      "company_count": 25,
+      "companies": [
+        "Ajanta Pharma",
+        "Amanta Healthcar",
+        "Artemis Medicare",
+        "Batliboi",
+        "Bharat Parenter.",
+        "ERIS Lifescience",
+        "Evonile Pharma",
+        "Fortis Health.",
+        "Fredun Pharma",
+        "GPT Healthcare",
+        "Greaves Cotton",
+        "Health X Platform",
+        "Indian Hotels Co",
+        "Jagsonpal Pharma",
+        "Marksans Pharma",
+        "Novartis India",
+        "Patanjali Foods",
+        "Pelatro",
+        "S Chand & Compan",
+        "Softtech Enginee",
+        "Stove Kraft",
+        "Suraksha Diagno.",
+        "Tinna Rubber",
+        "Windlas Biotech",
+        "Yatharth Hospit."
+      ]
+    },
+    {
       "fund_id": "carnelian",
       "fund_name": "Carnelian",
       "sighting_count": 39,
@@ -2238,39 +2272,6 @@
         "Tata Technolog.",
         "WPIL",
         "Yash Highvoltage"
-      ]
-    },
-    {
-      "fund_id": "perpetuity",
-      "fund_name": "Perpetuity",
-      "sighting_count": 39,
-      "company_count": 25,
-      "companies": [
-        "Ajanta Pharma",
-        "Amanta Healthcar",
-        "Artemis Medicare",
-        "Batliboi",
-        "Bharat Parenter.",
-        "ERIS Lifescience",
-        "Evonile Pharma",
-        "Fortis Health.",
-        "Fredun Pharma",
-        "GPT Healthcare",
-        "Greaves Cotton",
-        "Health X Platform",
-        "Indian Hotels Co",
-        "Jagsonpal Pharma",
-        "Marksans Pharma",
-        "Novartis India",
-        "Patanjali Foods",
-        "Pelatro",
-        "S Chand & Compan",
-        "Softtech Enginee",
-        "Stove Kraft",
-        "Suraksha Diagno.",
-        "Tinna Rubber",
-        "Windlas Biotech",
-        "Yatharth Hospit."
       ]
     },
     {
@@ -2574,7 +2575,7 @@
     {
       "fund_id": "solidarity",
       "fund_name": "Solidarity",
-      "sighting_count": 19,
+      "sighting_count": 20,
       "company_count": 11,
       "companies": [
         "Ajax Engineering",
@@ -2766,6 +2767,16 @@
       ]
     },
     {
+      "fund_id": "everflow-partners",
+      "fund_name": "Everflow Partners",
+      "sighting_count": 2,
+      "company_count": 2,
+      "companies": [
+        "ERIS Lifescience",
+        "Sterlite Tech."
+      ]
+    },
+    {
       "fund_id": "soic",
       "fund_name": "SOIC",
       "sighting_count": 2,
@@ -2774,21 +2785,12 @@
         "CSB Bank",
         "Indian Metals"
       ]
-    },
-    {
-      "fund_id": "everflow-partners",
-      "fund_name": "Everflow Partners",
-      "sighting_count": 1,
-      "company_count": 1,
-      "companies": [
-        "Sterlite Tech."
-      ]
     }
   ],
   "per_sector": [
     {
       "sector": "Industrials",
-      "sighting_count": 1078,
+      "sighting_count": 1079,
       "company_count": 282
     },
     {
@@ -2798,7 +2800,7 @@
     },
     {
       "sector": "Healthcare",
-      "sighting_count": 394,
+      "sighting_count": 396,
       "company_count": 104
     },
     {
@@ -2907,6 +2909,11 @@
       "company_count": 1
     },
     {
+      "sector": "Realty",
+      "sighting_count": 1,
+      "company_count": 1
+    },
+    {
       "sector": "Unknown",
       "sighting_count": 1,
       "company_count": 1
@@ -2918,6 +2925,30 @@
       "company": "Tieramet",
       "sector": "Industrial Products",
       "concall_date": "2026-12-01"
+    },
+    {
+      "fund_name": "Everflow Partners",
+      "company": "ERIS Lifescience",
+      "sector": "Healthcare",
+      "concall_date": "2026-10-26"
+    },
+    {
+      "fund_name": "Maximal Capital",
+      "company": "Brookfield India",
+      "sector": "Realty",
+      "concall_date": "2026-11-03"
+    },
+    {
+      "fund_name": "Perpetuity",
+      "company": "ERIS Lifescience",
+      "sector": "Healthcare",
+      "concall_date": "2026-10-26"
+    },
+    {
+      "fund_name": "Solidarity",
+      "company": "Sealmatic India",
+      "sector": "Industrials",
+      "concall_date": "2026-12-12"
     }
   ]
 }
