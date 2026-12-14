@@ -141,10 +141,10 @@ async function fetchViaFirecrawl(url) {
   const key = process.env.FIRECRAWL_API_KEY;
   if (!key) return null;
   try {
-    const resp = await fetch("https://api.firecrawl.dev/v1/scrape", {
+    const resp = await fetch("https://api.firecrawl.dev/v2/scrape", {
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${key}` },
-      body: JSON.stringify({ url, formats: ["markdown"] }),
+      body: JSON.stringify({ url, formats: ["markdown"], maxAge: 0 }),
     });
     if (!resp.ok) return null;
     const data = await resp.json();
