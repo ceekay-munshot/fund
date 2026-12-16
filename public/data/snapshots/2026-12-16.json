@@ -1,9 +1,9 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:15:16.831Z",
+  "generated_at": "2026-12-16T07:06:08.769Z",
   "totals": {
-    "sightings": 3820,
-    "companies": 1100,
+    "sightings": 3823,
+    "companies": 1101,
     "active_funds": 55
   },
   "per_fund": [
@@ -1843,6 +1843,47 @@
       ]
     },
     {
+      "fund_id": "aequitas",
+      "fund_name": "Aequitas",
+      "sighting_count": 57,
+      "company_count": 33,
+      "companies": [
+        "Alkyl Amines",
+        "Amara Raja Ener.",
+        "CMS Info Systems",
+        "Chambal Fert.",
+        "Chemplast Sanmar",
+        "Cosmo First",
+        "Crizac",
+        "D B Corp",
+        "DCM Shriram",
+        "DCW",
+        "Epigral",
+        "G N F C",
+        "Godawari Power",
+        "Godrej Agrovet",
+        "Huhtamaki India",
+        "I G Petrochems",
+        "Jagsonpal Pharma",
+        "Jindal Saw",
+        "KEC International",
+        "Mahanagar Gas",
+        "Matrimony.com",
+        "Paradeep Phosph.",
+        "Parag Milk Foods",
+        "Petronet LNG",
+        "Power Mech Proj.",
+        "SIS",
+        "Sanghvi Movers",
+        "Steel Str. Wheel",
+        "Tata Chemicals",
+        "Technocraf.Inds.",
+        "Time Technoplast",
+        "Transport Corp.",
+        "Updater Services"
+      ]
+    },
+    {
       "fund_id": "astute",
       "fund_name": "Astute Investment Management",
       "sighting_count": 57,
@@ -1888,46 +1929,6 @@
         "United Foodbrands",
         "Whirlpool India",
         "Yasho Industries"
-      ]
-    },
-    {
-      "fund_id": "aequitas",
-      "fund_name": "Aequitas",
-      "sighting_count": 56,
-      "company_count": 32,
-      "companies": [
-        "Alkyl Amines",
-        "Amara Raja Ener.",
-        "CMS Info Systems",
-        "Chambal Fert.",
-        "Cosmo First",
-        "Crizac",
-        "D B Corp",
-        "DCM Shriram",
-        "DCW",
-        "Epigral",
-        "G N F C",
-        "Godawari Power",
-        "Godrej Agrovet",
-        "Huhtamaki India",
-        "I G Petrochems",
-        "Jagsonpal Pharma",
-        "Jindal Saw",
-        "KEC International",
-        "Mahanagar Gas",
-        "Matrimony.com",
-        "Paradeep Phosph.",
-        "Parag Milk Foods",
-        "Petronet LNG",
-        "Power Mech Proj.",
-        "SIS",
-        "Sanghvi Movers",
-        "Steel Str. Wheel",
-        "Tata Chemicals",
-        "Technocraf.Inds.",
-        "Time Technoplast",
-        "Transport Corp.",
-        "Updater Services"
       ]
     },
     {
@@ -2011,11 +2012,12 @@
     {
       "fund_id": "girik",
       "fund_name": "Girik Capital",
-      "sighting_count": 47,
-      "company_count": 31,
+      "sighting_count": 48,
+      "company_count": 32,
       "companies": [
         "Amagi Media Labs",
         "Concord Biotech",
+        "Crystal Crop",
         "Deepa Jewellers",
         "Entero Healthcar",
         "Fairchem Organic",
@@ -2050,13 +2052,14 @@
     {
       "fund_id": "nafa",
       "fund_name": "Nafa Asset Managers",
-      "sighting_count": 46,
-      "company_count": 36,
+      "sighting_count": 47,
+      "company_count": 37,
       "companies": [
         "Apollo Micro Sys",
         "Avalon Tech",
         "Bharat Forge",
         "Century Plyboard",
+        "Chemplast Sanmar",
         "GE Shipping Co",
         "Glottis",
         "Go Fashion (I)",
@@ -2805,7 +2808,7 @@
     },
     {
       "sector": "Commodities",
-      "sighting_count": 391,
+      "sighting_count": 393,
       "company_count": 110
     },
     {
@@ -2889,6 +2892,11 @@
       "company_count": 1
     },
     {
+      "sector": "Fertilizers & Agrochemicals",
+      "sighting_count": 1,
+      "company_count": 1
+    },
+    {
       "sector": "Healthcare Equipment & Supplies",
       "sighting_count": 1,
       "company_count": 1
@@ -2919,5 +2927,24 @@
       "company_count": 1
     }
   ],
-  "new_today": []
+  "new_today": [
+    {
+      "fund_name": "Aequitas",
+      "company": "Chemplast Sanmar",
+      "sector": "Commodities",
+      "concall_date": "2026-12-15"
+    },
+    {
+      "fund_name": "Girik Capital",
+      "company": "Crystal Crop",
+      "sector": "Fertilizers & Agrochemicals",
+      "concall_date": "2026-12-15"
+    },
+    {
+      "fund_name": "Nafa Asset Managers",
+      "company": "Chemplast Sanmar",
+      "sector": "Commodities",
+      "concall_date": "2026-12-15"
+    }
+  ]
 }
