@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2026-12-31T21:00:05.799Z",
+  "generated_at": "2027-01-01T09:05:46.075Z",
   "totals": {
-    "sightings": 3830,
+    "sightings": 3834,
     "companies": 1103,
     "active_funds": 55
   },
@@ -10,7 +10,7 @@
     {
       "fund_id": "sapphire",
       "fund_name": "Sapphire Capital",
-      "sighting_count": 728,
+      "sighting_count": 729,
       "company_count": 407,
       "companies": [
         "ADF Foods",
@@ -425,7 +425,7 @@
     {
       "fund_id": "counter-cyclical",
       "fund_name": "Counter Cyclical",
-      "sighting_count": 310,
+      "sighting_count": 311,
       "company_count": 164,
       "companies": [
         "ABS Marine",
@@ -597,8 +597,8 @@
     {
       "fund_id": "incred",
       "fund_name": "InCred AMC",
-      "sighting_count": 276,
-      "company_count": 153,
+      "sighting_count": 278,
+      "company_count": 154,
       "companies": [
         "AAVAS Financiers",
         "APL Apollo Tubes",
@@ -689,6 +689,7 @@
         "Lemon Tree Hotel",
         "M & M Fin. Serv.",
         "MAS FINANC SER",
+        "Man Industries",
         "Mastek",
         "Max Healthcare",
         "Medi Assist Ser.",
@@ -2798,12 +2799,12 @@
   "per_sector": [
     {
       "sector": "Industrials",
-      "sighting_count": 1079,
+      "sighting_count": 1082,
       "company_count": 282
     },
     {
       "sector": "Consumer Discretionary",
-      "sighting_count": 855,
+      "sighting_count": 856,
       "company_count": 251
     },
     {
@@ -2940,9 +2941,33 @@
   "new_today": [
     {
       "fund_name": "Counter Cyclical",
+      "company": "Dollar Industrie",
+      "sector": "Consumer Discretionary",
+      "concall_date": "2026-11-18"
+    },
+    {
+      "fund_name": "Counter Cyclical",
       "company": "Matangi Rubber",
       "sector": "Auto Components",
       "concall_date": "2026-12-31"
+    },
+    {
+      "fund_name": "InCred AMC",
+      "company": "KSH International",
+      "sector": "Industrials",
+      "concall_date": "2026-11-09"
+    },
+    {
+      "fund_name": "InCred AMC",
+      "company": "Man Industries",
+      "sector": "Industrials",
+      "concall_date": "2026-11-13"
+    },
+    {
+      "fund_name": "Sapphire Capital",
+      "company": "Man Industries",
+      "sector": "Industrials",
+      "concall_date": "2026-11-13"
     }
   ]
 }
